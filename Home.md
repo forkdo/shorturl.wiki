@@ -1,3 +1,16 @@
+
+## 开发
+
+```bash
+# 格式化
+cargo fmt
+
+# 检测
+cargo fmt -- --check
+```
+
+## 构建
+
 1. 安装 [**`sqlx`**](https://github.com/launchbadge/sqlx/blob/main/sqlx-cli/README.md#install)：
 ```bash
 cargo install sqlx-cli
@@ -31,4 +44,14 @@ cargo run
 7. 构建
 ```bash
 cargo build --release
+```
+
+## 使用
+> 创建短链
+```bash
+curl -X POST http://127.0.0.1:3000/shorten -d '{"url": "https://github.com/forkdo/shorturl"}' -H "Content-Type: application/json"
+```
+> 结果
+```json
+{"short_url":"http://localhost:3000/3a088213"}
 ```
