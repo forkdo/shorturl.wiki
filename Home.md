@@ -42,9 +42,16 @@ Short URL Service
 
 > 创建短链
 ```bash
+# 随机生成
 $ curl -X POST http://127.0.0.1:3000/shorten -d '{"url": "https://github.com/forkdo/shorturl"}' -H "Content-Type: application/json"
 
 {"short_code":"6ef212fa","short_url":"http://localhost:3000/6ef212fa"}
+```
+```bash
+# 自定义短码
+$ curl -X POST http://127.0.0.1:3000/shorten -d '{"url": "https://github.com/forkdo/shorturl", "code": "shorturl"}' -H "Content-Type: application/json"
+
+{"short_code":"shorturl","short_url":"http://localhost:3000/shorturl"}
 ```
 
 > 查看短链
