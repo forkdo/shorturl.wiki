@@ -70,3 +70,12 @@ $ curl http://localhost:3000/get/6ef212fa
 
 {"short_code":"6ef212fa","original_url":"https://github.com/forkdo/shorturl"}
 ```
+
+> 查询数据库中的数据
+```sql
+$ sqlite3 url_shortener.db 'select * from urls'
+
+1|a6b070e5|https://github.com/forkdo/shorturl
+2|bb81d89c|https://github.com/jetsung
+3|f96eaa5a|https://gitcode.com/jetsung
+```
